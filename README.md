@@ -1,8 +1,10 @@
-# GSoC Leaderboard
+## Note for New Contributors
 
-A simple, open-source leaderboard for Google Summer of Code organizations.
+- This leaderboard uses the number of merged PRs to rank contributors. However, this is not an absolute or accurate measure of someone's contributions.
+- A single PR can involve as much work as 10 smaller PRs. Similarly, contributors may provide valuable help through investigations, discussions, debugging, or suggesting solutions without merging a PR themselves.
+- For example, someone might investigate an issue, share a working solution, and help another contributor turn that solution into a PR.
 
-The goal of this project is to help new contributors quickly understand the activity level of different organizations by showing contributor statistics such as pull requests, merged pull requests, and issues.
+There is a lot more happening in open-source contributions than merged PR counts can capture. This leaderboard is only intended to provide a general overview of contributor activity, not measure the actual value of someone's contributions.
 
 ## Why was this created?
 
@@ -13,15 +15,6 @@ When exploring organizations for Google Summer of Code, it can be difficult to e
 - How many pull requests are being merged
 
 This project aims to make that information easier to discover through a simple and transparent interface.
-
-## Features
-
-- Organization-specific leaderboards
-- Pull request statistics
-- Merged pull request statistics
-- Issue statistics
-- Search organizations
-- Open-source and transparent data collection
 
 ## Data Updates
 
@@ -36,21 +29,6 @@ This project is completely open source.
 The source code, data collection scripts, and deployment configuration are publicly available so that anyone can inspect how the data is gathered and displayed.
 
 Transparency is an important goal of this project.
-
-## Contributing
-
-Contributions of all sizes are welcome.
-
-Whether you want to:
-
-- Fix a bug
-- Improve the UI
-- Add support for a new platform
-- Improve data collection
-- Add a new organization
-- Improve documentation
-
-feel free to open an issue or submit a pull request.
 
 ### Getting Started
 
